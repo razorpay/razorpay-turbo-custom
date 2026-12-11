@@ -8,7 +8,7 @@
 
 Pod::Spec.new do |s|
   s.name             = 'razorpay-turbo-custom'
-  s.version          = "2.1.10"
+  s.version          = "2.1.11"
   s.summary          = "CocoaPod implementation of Razorpay's Turbo in-app UPI Payments"
 
   s.description      = <<-DESC
@@ -26,7 +26,7 @@ Pod::Spec.new do |s|
   s.author           = { 'ramprasadAnand' => 'ramprasad.a@razorpay.com' }
   s.source           = { :git => 'https://github.com/razorpay/razorpay-turbo-custom.git', :tag => s.version.to_s }
 
-  s.ios.deployment_target = '12.0'
+  s.ios.deployment_target = '15.0'
   s.swift_version = '5.0'
 
   s.subspec 'Core' do |core| 
